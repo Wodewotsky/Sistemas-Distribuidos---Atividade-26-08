@@ -1,0 +1,13 @@
+C:\Users\ADILSON WODEWOTSKY>ping google.com
+
+Disparando google.com [172.217.172.46] com 32 bytes de dados:
+Resposta de 172.217.172.46: bytes=32 tempo=16ms TTL=115
+Resposta de 172.217.172.46: bytes=32 tempo=14ms TTL=115
+Resposta de 172.217.172.46: bytes=32 tempo=16ms TTL=115
+Resposta de 172.217.172.46: bytes=32 tempo=260ms TTL=115
+
+Estatísticas do Ping para 172.217.172.46:
+    Pacotes: Enviados = 4, Recebidos = 4, Perdidos = 0 (0% de
+             perda),
+Aproximar um número redondo de vezes em milissegundos:
+    Mínimo = 14ms, Máximo = 260ms, Média = 76ms
