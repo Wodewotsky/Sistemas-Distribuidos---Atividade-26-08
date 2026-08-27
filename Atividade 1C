@@ -1,0 +1,26 @@
+tracert google.com
+
+Rastreando a rota para google.com [2800:3f0:4001:80d::200e]
+com no máximo 30 saltos:
+
+  1     3 ms     2 ms     2 ms  2804:868:d052:c24e::1
+  2     4 ms     4 ms     4 ms  2804:868:1:0:201:77:113:243
+  3     4 ms     4 ms     4 ms  2804:868:1:201::a
+  4     4 ms     4 ms     4 ms  2804:868:3:cd17::80
+  5     5 ms     4 ms     5 ms  2804:868:3:cd17::85
+  6     5 ms     5 ms     4 ms  2804:868:3:cd17::83
+  7     6 ms     6 ms     6 ms  2001:4860:1:1::2ce2
+  8     8 ms     9 ms     8 ms  2001:4860:0:1::6137
+  9     7 ms     6 ms     6 ms  2001:4860:0:1::98f1
+ 10     5 ms     6 ms     6 ms  2800:3f0:4001:80d::200e
+
+Rastreamento concluído.
+
+1. Quantos saltos apareceram?
+10 saltos
+2. Todos responderam?
+sim, todos responderam e apresentaram os IPs
+3. Apareceu * * * em algum salto?
+não
+4. O seu computador está conectado diretamente ao servidor do Google?
+não diretamente, ele passa por vários outros até chegar até mim.
